@@ -4,9 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BhinnekaVenture 7 - Keberagaman dalam Bingkai Bhinneka Tunggal Ika</title>
- <style>
-  html { background: url("bg.jpg.jpeg") center/cover fixed !important; }
-  body, body > div, main { background: transparent !important; }
+<style>
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: url("bg.jpg.jpeg") center/cover;
+    opacity: 0.25;
+    pointer-events: none;
+    z-index: 9999;
+  }
 </style>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
